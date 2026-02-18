@@ -39,19 +39,9 @@ As the founder of SANJOUIN.com and RINgroup and Lead Developer of the open-sourc
 
 ---
 
-## 🔓 Open Source
-
-I believe in pragmatic open-source usage and contribution.  
-Technology should empower — not overcomplicate.
-
-Lead Developer of:
-- SynoCP
-
----
-
 ## 🏢 Founder Perspective
 
-Building digital systems is not only about writing code —  
+Building digital systems is not only about writing code  
 it’s about creating long-term value.
 
 Through SANJOUIN.com and RINgroup, I combine development expertise with strategic product thinking.
